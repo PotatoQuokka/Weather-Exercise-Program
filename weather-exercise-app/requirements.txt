@@ -1,0 +1,6 @@
+Flask
+waitress
+requests
+googlemaps
+folium
+tkinterweb
